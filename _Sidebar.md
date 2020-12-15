@@ -11,7 +11,7 @@ Java
 * [[Command]]
 
 JavaScript
-* [[Command]]
+* [[内部DOM取得方法について]]
 
 Sample
 * [[ページ名]]
