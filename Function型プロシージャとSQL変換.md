@@ -1,8 +1,8 @@
 Function型プロシージャをSQLへ変換する方法を記載する。
 
+### Function型プロシージャ
 
-
-'''
+```
 CREATE FUNCTION Test.testtable(@id CHAR(32))
 
 RETURNS @RETTBL TABLE
@@ -20,7 +20,7 @@ BEGIN
 END
 ```
 
-SQL型
+### SQL
 ```
 CREATE TABLE #RETTBL (
 	ID CHAR(32)
