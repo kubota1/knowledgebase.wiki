@@ -8,6 +8,8 @@ git push -u origin main
 
 ### 
 
+## 稀に使うコマンド
+
 ### ブランチ削除
 ```
 git remote rm origin
