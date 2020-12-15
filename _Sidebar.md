@@ -8,7 +8,7 @@ Python
 * [[Command]]
 
 Java
-* [[Command]]
+* [[バージョンごとの文法]]
 
 JavaScript
 * [[コード]]
