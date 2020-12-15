@@ -1,4 +1,4 @@
-getElementById関数内に、別の関数を埋め込め実施する。
+getElementById関数内に、別の関数を埋め込め実施。
 
 下記例は、「document.fieldsTab["abc"]  = 123456abcdefspan」から「replace("span", "")」実施し、<br>
 ID「123456abcdef」の要素を取得するコードである。<br>
