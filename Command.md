@@ -1,4 +1,4 @@
-## Python
+## よく使うコマンド
 ### 拡張子変換
 ```Python
  jupyter nbconvert --to python Test.ipynb
@@ -11,7 +11,7 @@ pyinstaller Test.py --onefile
 
 ### 
 
-## 初回環境設定
+## 初回環境設定コマンド
 ### インストール
 ```Python
 pip install -U pip
@@ -32,4 +32,9 @@ pip install jupyter
 pip install bs4
 pip install pandas
 pip install selenium
+```
+
+### インストールチェック
+```Python
+where python
 ```
